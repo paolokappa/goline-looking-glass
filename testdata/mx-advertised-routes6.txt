@@ -1,0 +1,3 @@
+inet6.0: 200000 destinations, 600000 routes (199900 active, 5 holddown, 80 hidden)
+Prefix                  Nexthop              MED     Lclpref    AS path
+* 2001:db8::/32           Self                 100                I

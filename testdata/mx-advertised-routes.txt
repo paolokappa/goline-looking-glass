@@ -1,0 +1,3 @@
+inet.0: 950000 destinations, 2850000 routes (949800 active, 7 holddown, 120 hidden)
+Prefix                  Nexthop              MED     Lclpref    AS path
+* 192.0.2.0/24            Self                 100                I

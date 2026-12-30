@@ -1,0 +1,5 @@
+traceroute6 to 2001:4860:4860::8888 (2001:4860:4860::8888) from 2001:db8::1, 64 hops max, 12 byte packets
+1  core1.ix-one.example.net (2001:db8::3)  3.441 ms  3.520 ms  3.398 ms
+2  * * *
+3  2001:db8:ffff::1 (2001:db8:ffff::1)  6.210 ms  6.105 ms  6.177 ms
+4  dns.google (2001:4860:4860::8888)  6.302 ms  6.254 ms  6.519 ms

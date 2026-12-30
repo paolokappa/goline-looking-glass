@@ -1,0 +1,26 @@
+# The real configuration: it holds the passwords of the routers
+/config.json
+/known_hosts
+*.env
+*.pem
+*.key
+
+# Made by tools/peeringdb.py, and the MaxMind files
+/data/
+*.mmdb
+
+# Build and tests
+/build/
+*.test
+*.out
+__pycache__/
+
+# Logs, backups, editors
+/logs/
+*.log
+*.bak
+*~
+*.swp
+.vscode/
+.idea/
+.DS_Store

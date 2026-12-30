@@ -1,0 +1,387 @@
+Peer: 198.51.100.21+179 AS 64504 Local: 198.51.100.22+63397 AS 64496
+Description: Danube Telecom AS64504 IPv4
+Group: AS64504                Routing-Instance: master
+Forwarding routing-instance: master
+Type: External    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: Hold Timer Expired Error
+Export: [ TO_AS64504 ] Import: [ NORMALIZE FROM_AS64504 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 2d 7:20:30
+Peer ID: 198.51.100.213  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64504)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              700
+Received prefixes:            948100
+Accepted prefixes:            948100
+Suppressed due to damping:    0
+Advertised prefixes:          1
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 996984	Updates 91485	Refreshes 1	Octets 6241379
+Peer: 198.51.100.25+179 AS 64505 Local: 198.51.100.22+61061 AS 64496
+Description: Lakeside Fibre AS64505
+Group: AS64505                Routing-Instance: master
+Forwarding routing-instance: master
+Type: External    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64505 ] Import: [ NORMALIZE FROM_AS64505 REJECT-ALL ]
+Options: <LocalAddress AuthKey HoldTime LogUpDown PeerAS Refresh>
+Authentication key is configured
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 5w2d 10:20:30
+Peer ID: 198.51.100.238  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64505)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              300000
+Received prefixes:            947000
+Accepted prefixes:            947000
+Suppressed due to damping:    0
+Advertised prefixes:          1
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 431433	Updates 57746	Refreshes 1	Octets 7300437
+Peer: 198.51.100.29+179 AS 64506 Local: 198.51.100.22+59719 AS 64496
+Description: Route monitor
+Group: AS64506                Routing-Instance: master
+Forwarding routing-instance: master
+Type: External    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64506 ] Import: [ NORMALIZE FROM_AS64506 REJECT-ALL ]
+Options: <LocalAddress AuthKey HoldTime LogUpDown PeerAS Refresh>
+Authentication key is configured
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.224  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast inet6-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64506)
+Table inet6.0 Bit: 20000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              0
+Received prefixes:            0
+Accepted prefixes:            0
+Suppressed due to damping:    0
+Advertised prefixes:          200000
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              0
+Received prefixes:            0
+Accepted prefixes:            0
+Suppressed due to damping:    0
+Advertised prefixes:          950000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 559051	Updates 46654	Refreshes 1	Octets 8713151
+Peer: 192.0.2.3+179 AS 64496 Local: 198.51.100.22+55994 AS 64496
+Description: core 2.3
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.229  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              1200
+Received prefixes:            210000
+Accepted prefixes:            210000
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 989088	Updates 79671	Refreshes 1	Octets 8148006
+Peer: 192.0.2.4+179 AS 64496 Local: 198.51.100.22+57710 AS 64496
+Description: core 2.4
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.218  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              1200
+Received prefixes:            210000
+Accepted prefixes:            210000
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 505999	Updates 70207	Refreshes 1	Octets 9172618
+Peer: 192.0.2.5+179 AS 64496 Local: 198.51.100.22+62745 AS 64496
+Description: core 2.5
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.223  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              1200
+Received prefixes:            210000
+Accepted prefixes:            210000
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 320029	Updates 98307	Refreshes 1	Octets 7062872
+Peer: 192.0.2.130+179 AS 64496 Local: 198.51.100.22+54757 AS 64496
+Description: core 130
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.220  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              0
+Received prefixes:            0
+Accepted prefixes:            0
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 136598	Updates 26746	Refreshes 1	Octets 2706710
+Peer: 192.0.2.140+179 AS 64496 Local: 198.51.100.22+57664 AS 64496
+Description: core 140
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 198.51.100.22 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.216  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              0
+Received prefixes:            0
+Accepted prefixes:            0
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 631641	Updates 54247	Refreshes 1	Octets 7064162
+Peer: 2001:db8::3+179 AS 64496 Local: 2001:db8::1+51367 AS 64496
+Description: core 3
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 2001:db8::1 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.250  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet6-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet6.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              1200
+Received prefixes:            210000
+Accepted prefixes:            210000
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 509327	Updates 19742	Refreshes 1	Octets 7268638
+Peer: 2001:db8::4+179 AS 64496 Local: 2001:db8::1+50014 AS 64496
+Description: core 4
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 2001:db8::1 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.232  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet6-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet6.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              1200
+Received prefixes:            210000
+Accepted prefixes:            210000
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 866733	Updates 66585	Refreshes 1	Octets 2060782
+Peer: 2001:db8::5+179 AS 64496 Local: 2001:db8::1+64472 AS 64496
+Description: core 5
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 2001:db8::1 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.248  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet6-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet6.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              1200
+Received prefixes:            210000
+Accepted prefixes:            210000
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 518746	Updates 51299	Refreshes 1	Octets 3515581
+Peer: 2001:db8::130+179 AS 64496 Local: 2001:db8::1+55655 AS 64496
+Description: core 130
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 2001:db8::1 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.225  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet6-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet6.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              0
+Received prefixes:            0
+Accepted prefixes:            0
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 124034	Updates 28345	Refreshes 1	Octets 2467705
+Peer: 2001:db8:1::140+179 AS 64496 Local: 2001:db8::1+63264 AS 64496
+Description: core 140
+Group: AS64496                Routing-Instance: master
+Forwarding routing-instance: master
+Type: Internal    State: Established    Flags: <Sync>
+Last State: OpenConfirm   Last Event: RecvKeepAlive
+Last Error: None
+Export: [ TO_AS64496 ] Import: [ NORMALIZE FROM_AS64496 REJECT-ALL ]
+Options: <LocalAddress HoldTime LogUpDown PeerAS Refresh>
+Local Address: 2001:db8::1 Holdtime: 90 Preference: 170
+Number of flaps: 1
+Last flap event: HoldTime
+Up/Down Time : 3w4d 5:06:07
+Peer ID: 198.51.100.245  Local ID: 192.0.2.1       Active Holdtime: 90
+Keepalive Interval: 30         Group index: 1   Peer index: 0    SNMP index: 1
+NLRI for this session: inet6-unicast
+Peer supports Refresh capability (2)
+Peer supports 4 byte AS extension (peer-as 64496)
+Table inet6.0 Bit: 30000
+RIB State: BGP restart is complete
+Send state: in sync
+Active prefixes:              0
+Received prefixes:            0
+Accepted prefixes:            0
+Suppressed due to damping:    0
+Advertised prefixes:          900000
+Stale routes from peer are kept for: 300
+Last traffic (seconds): Received 1    Sent 7    Checked 107240
+Input messages:  Total 368901	Updates 19510	Refreshes 1	Octets 9991453

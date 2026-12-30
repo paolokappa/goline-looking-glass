@@ -1,0 +1,60 @@
+{
+  "site": {
+    "asn": 64496,
+    "name": "Example Networks",
+    "url": "https://www.example.net",
+    "contact": "noc@example.net",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "lat": 47.38,
+    "lon": 8.54,
+    "domain": "example.net",
+    "exchanges": {
+      "ix-one": "Example IX"
+    }
+  },
+  "listen": "127.0.0.1:3002",
+  "knownHosts": "known_hosts",
+  "dataDir": "data",
+  "geoCity": "",
+  "geoASN": "",
+  "logFile": "",
+  "hiddenPeers": [],
+  "security": {
+    "rateLimit": {
+      "windowMs": 900000,
+      "max": 100
+    },
+    "allowedOrigins": []
+  },
+  "routers": [
+    {
+      "name": "router1",
+      "title": "Router 1 - Your city",
+      "osType": "junos",
+      "location": "Your city",
+      "ipv4Enabled": true,
+      "ipv6Enabled": true,
+      "connection": {
+        "host": "router1.example.net",
+        "port": 22,
+        "username": "ellegi-goline",
+        "password": "changeme!"
+      }
+    },
+    {
+      "name": "router2",
+      "title": "Router 2 - Your city",
+      "osType": "huawei",
+      "location": "Your city",
+      "ipv4Enabled": true,
+      "ipv6Enabled": true,
+      "connection": {
+        "host": "router2.example.net",
+        "port": 22,
+        "username": "ellegi-goline",
+        "password": "changeme!"
+      }
+    }
+  ]
+}

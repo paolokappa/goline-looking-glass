@@ -1,0 +1,14 @@
+BGP local router ID : 192.0.2.2
+Local AS number : 64496
+Total number of peers : 10                 Peers in established state : 10
+Peer                             V          AS  MsgRcvd  MsgSent  OutQ  Up/Down       State  PrefRcv
+2001:DB8:A::1                    4       64500 60993122    51838     0 0590h29m Established   200806
+2001:DB8:B::1                    4       64501 74534985    40503     0 0632h20m Established   209850
+2001:DB8:C::1                    4       64502 54295903    46117     0 0706h29m Established   201329
+2001:DB8:D::1                    4       64503 52611352    53459     0 0381h11m Established   205139
+2001:DB8::1                      4       64496   469586    41899     0 2225h08m Established   152200
+2001:DB8::3                      4       64496   340693    39326     0 1280h29m Established   169800
+2001:DB8::4                      4       64496   258216    44516     0 1684h38m Established   194900
+2001:DB8::5                      4       64496   135604    31645     0 2141h25m Established   195400
+2001:DB8::130                    4       64496   893630    52178     0 0323h07m Established        0
+2001:DB8:1::140                  4       64496   603910    46809     0 0356h50m Established        0

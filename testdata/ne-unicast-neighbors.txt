@@ -1,0 +1,324 @@
+BGP Peer is 198.51.100.1,  remote AS 64500
+Type: EBGP link
+Peer's description: "AS64500_Alpine_Transit"
+BGP version 4, Remote router ID 198.51.100.233
+Update-group ID: 5
+BGP current state: Established, Up for 100d04h09m09s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 950100
+Received active routes total: 3300
+Advertised total routes: 1
+Port: Local - 61360        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 5776544 messages
+Update messages                633845
+KeepAlive messages             99496
+Sent: Total 26658 messages
+Update messages                4
+Authentication type configured: MD5
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64500_IPv4_IN
+Export route policy is: AS64500_IPv4_OUT
+No import distribute policy
+BGP Peer is 198.51.100.5,  remote AS 64501
+Type: EBGP link
+Peer's description: "AS64501_Nordic_Backbone"
+BGP version 4, Remote router ID 198.51.100.246
+Update-group ID: 8
+BGP current state: Established, Up for 10d01h02m03s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 949000
+Received active routes total: 1200
+Advertised total routes: 1
+Port: Local - 58503        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 5607758 messages
+Update messages                924355
+KeepAlive messages             14432
+Sent: Total 72793 messages
+Update messages                4
+Authentication type configured: MD5
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64501_IPv4_IN
+Export route policy is: AS64501_IPv4_OUT
+No import distribute policy
+BGP Peer is 198.51.100.9,  remote AS 64502
+Type: EBGP link
+Peer's description: "AS64502_Atlantic_Carrier"
+BGP version 4, Remote router ID 198.51.100.237
+Update-group ID: 8
+BGP current state: Established, Up for 00d00h12m03s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 948000
+Received active routes total: 900
+Advertised total routes: 1
+Port: Local - 64149        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 3561404 messages
+Update messages                181445
+KeepAlive messages             34528
+Sent: Total 91032 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64502_IPv4_IN
+Export route policy is: AS64502_IPv4_OUT
+No import distribute policy
+BGP Peer is 192.0.2.1,  remote AS 64496
+Type: IBGP link
+Peer's description: "core_1"
+BGP version 4, Remote router ID 198.51.100.209
+Update-group ID: 8
+BGP current state: Established, Up for 22d05h06m07s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 210000
+Received active routes total: 5000
+Advertised total routes: 900000
+Port: Local - 56816        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 5297423 messages
+Update messages                471122
+KeepAlive messages             93105
+Sent: Total 38330 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64496_IPv4_IN
+Export route policy is: AS64496_IPv4_OUT
+No import distribute policy
+BGP Peer is 192.0.2.3,  remote AS 64496
+Type: IBGP link
+Peer's description: "core_3"
+BGP version 4, Remote router ID 198.51.100.231
+Update-group ID: 9
+BGP current state: Established, Up for 22d05h06m07s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 210000
+Received active routes total: 5000
+Advertised total routes: 900000
+Port: Local - 50602        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 5479030 messages
+Update messages                653256
+KeepAlive messages             27294
+Sent: Total 85116 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64496_IPv4_IN
+Export route policy is: AS64496_IPv4_OUT
+No import distribute policy
+BGP Peer is 192.0.2.4,  remote AS 64496
+Type: IBGP link
+Peer's description: "core_4"
+BGP version 4, Remote router ID 198.51.100.224
+Update-group ID: 4
+BGP current state: Established, Up for 22d05h06m07s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 210000
+Received active routes total: 5000
+Advertised total routes: 900000
+Port: Local - 57837        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 1834332 messages
+Update messages                688095
+KeepAlive messages             10473
+Sent: Total 48033 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64496_IPv4_IN
+Export route policy is: AS64496_IPv4_OUT
+No import distribute policy
+BGP Peer is 192.0.2.5,  remote AS 64496
+Type: IBGP link
+Peer's description: "core_5"
+BGP version 4, Remote router ID 198.51.100.203
+Update-group ID: 4
+BGP current state: Established, Up for 22d05h06m07s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 210000
+Received active routes total: 5000
+Advertised total routes: 900000
+Port: Local - 51242        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 4080043 messages
+Update messages                326765
+KeepAlive messages             65434
+Sent: Total 31656 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64496_IPv4_IN
+Export route policy is: AS64496_IPv4_OUT
+No import distribute policy
+BGP Peer is 192.0.2.130,  remote AS 64496
+Type: IBGP link
+Peer's description: "core_130"
+BGP version 4, Remote router ID 198.51.100.244
+Update-group ID: 7
+BGP current state: Established, Up for 22d05h06m07s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 0
+Received active routes total: 0
+Advertised total routes: 900000
+Port: Local - 60055        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 9376666 messages
+Update messages                977899
+KeepAlive messages             28580
+Sent: Total 46922 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64496_IPv4_IN
+Export route policy is: AS64496_IPv4_OUT
+No import distribute policy
+BGP Peer is 192.0.2.140,  remote AS 64496
+Type: IBGP link
+Peer's description: "core_140"
+BGP version 4, Remote router ID 198.51.100.245
+Update-group ID: 5
+BGP current state: Established, Up for 22d05h06m07s
+BGP current event: KATimerExpired
+BGP last state: OpenConfirm
+BGP Peer Up count: 3
+Received total routes: 0
+Received active routes total: 0
+Advertised total routes: 900000
+Port: Local - 54393        Remote - 179
+Configured: Connect-retry Time: 32 sec
+Configured: Active Hold Time: 180 sec   Keepalive Time:60 sec
+Negotiated: Active Hold Time: 90 sec   Keepalive Time:30 sec
+Peer optional capabilities:
+Peer supports bgp multi-protocol extension
+Peer supports bgp 4-byte-as capability
+Address family IPv4 Unicast: advertised and received
+Received: Total 8761155 messages
+Update messages                900677
+KeepAlive messages             24123
+Sent: Total 18368 messages
+Update messages                4
+Authentication type configured: None
+Last keepalive received: 2026-01-02 03:04:05+00:00
+Minimum route advertisement interval is 30 seconds
+Optional capabilities:
+Route refresh capability has been enabled
+Peer Preferred Value: 0
+Routing policy configured:
+No import update filter list
+Import route policy is: AS64496_IPv4_IN
+Export route policy is: AS64496_IPv4_OUT
+No import distribute policy

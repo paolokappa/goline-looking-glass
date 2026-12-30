@@ -1,0 +1,5 @@
+traceroute to 8.8.8.8 (8.8.8.8), 30 hops max, 52 byte packets
+1  core1.ix-one.example.net (192.0.2.3)  3.512 ms  3.604 ms  3.377 ms
+2  * * *
+3  * * *
+4  dns.google (8.8.8.8) [AS  15169]  8.120 ms  6.415 ms  7.903 ms

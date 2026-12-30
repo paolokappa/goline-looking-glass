@@ -1,0 +1,23 @@
+BGP local router ID : 192.0.2.2
+Local AS number : 64496
+Paths:   1 available, 1 best, 1 select, 0 best-external, 0 add-path
+BGP routing table entry information of 2001:DB8::/32:
+Network route.
+From: :: (0.0.0.0)
+Route Duration: 101d02h03m04s
+Direct Out-interface: NULL0
+Original nexthop: ::
+Qos information : 0x0
+Community: <64496:10000>
+AS-path Nil, origin igp, MED 0, localpref 40000, pref-val 0, valid, local, best, select, pre 255
+Local path-id: 0
+Advertised to such 9 peers:
+2001:DB8::3
+2001:DB8::4
+2001:DB8::5
+2001:DB8::130
+2001:DB8:1::140
+2001:DB8:A::1
+2001:DB8:B::1
+2001:DB8:C::1
+2001:DB8:D::1

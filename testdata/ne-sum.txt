@@ -1,0 +1,14 @@
+BGP local router ID : 192.0.2.2
+Local AS number : 64496
+Total number of peers : 10                 Peers in established state : 10
+Peer                             V          AS  MsgRcvd  MsgSent  OutQ  Up/Down       State  PrefRcv
+198.51.100.1                     4       64500 250000000    51200     0 2404h16m Established   950000
+198.51.100.5                     4       64501 186927589    43590     0 2246h12m Established   949441
+198.51.100.9                     4       64502 100213817    47567     0 2131h36m Established   948560
+198.51.100.13                    4       64503 106676205    45698     0 1819h39m Established   949385
+192.0.2.1                        4       64496   841111    49413     0 1847h31m Established   671520
+192.0.2.3                        4       64496   281293    47024     0 0358h07m Established   547270
+192.0.2.4                        4       64496   509160    40153     0 1014h56m Established   266150
+192.0.2.5                        4       64496   951205    40709     0 1821h08m Established   544640
+192.0.2.130                      4       64496   273119    56762     0 1218h09m Established        0
+192.0.2.140                      4       64496   589972    35567     0 0838h52m Established        0

@@ -1,0 +1,20 @@
+inet.0: 950000 destinations, 2850000 routes (949800 active, 7 holddown, 120 hidden)
++ = Active Route, - = Last Active, * = Both
+8.8.8.0/24         *[BGP/170] 2w3d 04:06:06, MED 0, localpref 300
+AS path: 15169 I, validation-state: valid
+>  to 192.0.2.3 via et-0/0/0.0
+[BGP/170] 1w2d 03:05:05, MED 0, localpref 300
+AS path: 15169 I, validation-state: valid
+>  to 192.0.2.4 via et-0/0/0.0
+[BGP/170] 2w3d 04:06:01, MED 0, localpref 300
+AS path: 15169 I, validation-state: valid
+>  to 192.0.2.5 via et-0/0/0.0
+[BGP/170] 2d 07:11:30, localpref 200
+AS path: 64504 15169 I, validation-state: valid
+>  to 198.51.100.21 via xe-0/1/0.0
+[BGP/170] 3w4d 05:07:07, MED 0, localpref 200
+AS path: 64505 15169 I, validation-state: valid
+>  to 198.51.100.25 via xe-0/1/1.0
+[BGP/170] 6d 09:10:11, MED 500, localpref 200
+AS path: 64506 64507 15169 I, validation-state: valid
+>  to 198.51.100.29 via xe-0/1/2.0

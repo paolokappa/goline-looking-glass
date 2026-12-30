@@ -1,0 +1,11 @@
+BGP Local router ID is 192.0.2.2
+Status codes: * - valid, > - best, d - damped, x - best external, a - add path,
+h - history,  i - internal, s - suppressed, S - Stale
+Origin : i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V - valid, I - invalid, N - not-found
+Total Number of Routes: 1
+*>     Network  : 2001:DB8::                               PrefixLen : 32
+NextHop  : 2001:DB8:A::2                            LocPrf    :
+MED      : 0                                        PrefVal   : 0
+Label    :
+Path/Ogn : 64496i
